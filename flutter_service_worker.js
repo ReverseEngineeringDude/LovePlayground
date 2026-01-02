@@ -3,7 +3,7 @@ const MANIFEST = 'flutter-app-manifest';
 const TEMP = 'flutter-temp-cache';
 const CACHE_NAME = 'flutter-app-cache';
 
-const RESOURCES = {"main.dart.js": "57877149622a866555411aaf0abf7831",
+const RESOURCES = {"main.dart.js": "82beb0fb056f181e39f15060414a4348",
 "favicon.png": "b84df0ae820df41ed98ed888e8088b3b",
 "index.html": "f055150efed79d224dab94d390ff534a",
 "/": "f055150efed79d224dab94d390ff534a",
@@ -12,7 +12,7 @@ const RESOURCES = {"main.dart.js": "57877149622a866555411aaf0abf7831",
 "icons/Icon-512.png": "ae21648af0f812a0a46610a6d0743598",
 "icons/Icon-maskable-192.png": "9a1a9d4a3245ed64ff06a1dff61b57a0",
 "flutter.js": "24bc71911b75b5f8135c949e27a2984e",
-"flutter_bootstrap.js": "cc44dfad5267973c6b8db8207ce33723",
+"flutter_bootstrap.js": "4164c30abf3738746825d0eefc0f3ae6",
 "version.json": "af7cc3cfbf362b93dc1d25698cda9dc8",
 "assets/AssetManifest.bin.json": "4a0b5c68719362d0a440e19c6fccb993",
 "assets/NOTICES": "4445b9508f1b274ceaf0399c71ba1b52",
